@@ -14,7 +14,7 @@ $$
 
 可以训练出一个3层单隐藏层的神经网络, 输入X_i, 得到实数Y_i, 代表排序位置.
 
-如果强令具有单调性, 则
+如果强令具有单调性, 加入f0这个nonlinear activation function, 并且加入约束条件.
 $$
 y _ { i } = \sum _ { j = 1 } ^ { M } w _ { 2 j } \cdot f _ { 0 } \left( \beta _ { j } \left( w _ { 1 j } x _ { i } - b _ { j } \right) \right)
 $$
