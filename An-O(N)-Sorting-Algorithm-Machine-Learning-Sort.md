@@ -11,3 +11,13 @@ a'_i >= a'_{i+1} for any a'_i , a'_{i+1} ∈ A'. Take a'_i as the input that ran
 $$ 
 y _ { i } = \sum _ { j = 1 } ^ { M } w _ { 2 j } \exp \left( - \left( \beta _ { j } \left( w _ { 1 j } x _ { i } - b _ { j } \right) \right) ^ { 2 } \right)
 $$
+
+可以训练出一个3层单隐藏层的神经网络, 输入X_i, 得到实数Y_i, 代表排序位置.
+
+如果强令具有单调性, 则
+$$
+y _ { i } = \sum _ { j = 1 } ^ { M } w _ { 2 j } \cdot f _ { 0 } \left( \beta _ { j } \left( w _ { 1 j } x _ { i } - b _ { j } \right) \right)
+\\
+\begin{aligned} d y _ { i } = & \sum _ { j = 1 } ^ { m } w _ { 1 j } w _ { 2 j } \beta _ { j } \cdot d f _ { 0 } \left( \beta _ { j } \left( w _ { 1 j } x _ { i } - b _ { j } \right) \right) \leq 0 \\ & \forall x _ { i } \in [ - \infty , + \infty ] \end{aligned}
+$$
+
