@@ -6,7 +6,8 @@ a'_i >= a'_{i+1} for any a'_i , a'_{i+1} ∈ A'. Take a'_i as the input that ran
 
 也就是说用一个子序列A', 来拟合累计概率分布函数. 这样把排序问题变成了一个拟合问题.
 
-使用了GVM
+使用了GVM,  General Vector Machine (GVM), which is a 3-layer neural network and has only 1 hidden layer.
+
 $$ 
 y _ { i } = \sum _ { j = 1 } ^ { M } w _ { 2 j } \exp \left( - \left( \beta _ { j } \left( w _ { 1 j } x _ { i } - b _ { j } \right) \right) ^ { 2 } \right)
 $$
