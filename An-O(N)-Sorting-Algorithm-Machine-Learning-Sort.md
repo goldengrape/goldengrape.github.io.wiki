@@ -1,1 +1,8 @@
-https://arxiv.org/pdf/1805.04272.pdf
+
+* [全文](https://arxiv.org/pdf/1805.04272.pdf)
+* 技巧关键:
+
+>In order to do that, we choose N0 numbers out of sequence S randomly, which is called the training sequence A, $ A = {a_1, a_2, · · · , a_{N0}} $ . This training sequence A should share a similar probability distribution to the distribution of the whole sequence S. A is sorted using the conventional comparison sorting algorithm to get a fully sorted sequence A', consequently 
+a'_i >= a'_{i+1} for any a'_i , a'_{i+1} ∈ A'. Take a'_i as the input that ranks i in A', i/N0 as the output, the correspondence between i/N0 and a'_i can then be considered as a cumulative distribution function F(x; N0) of sequence A. In fact, F(x; N0) is an approximate function of the distribution function F(x; N) of the whole sequence S. Now, the sorting problem has been transformed into a fitting problem of distribution function
+
+也就是说用一个子序列A', 来拟合累计概率分布函数.
