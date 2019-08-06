@@ -1,5 +1,28 @@
 # 类
 
+## 分支
+
+```c++
+if (条件1){
+    do_true1_thing();
+}else if (条件){
+    do_true2_thing();
+}else{
+    do_something_else;
+}
+```
+
+```c++
+switch (表达式){
+    case 常量1: do_case1_thing; break;
+    case 常量2: do_case2_thing; break;
+    default: do_default_thing;
+}
+```
+注意switch中，case后面是常量，不是表达式求解；每句后面要跟break。
+
+
+
 ## 构造函数
 
 ### 普通带有参数的构造函数：
