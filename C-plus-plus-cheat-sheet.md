@@ -70,6 +70,9 @@ int main() {
 ## 构造函数
 
 ### 普通的带有参数的构造函数：
+
+在新建类的object时候，要传递参数进去完成初始化。
+
 ```c++
 // 类定义
 class Point{
@@ -85,6 +88,9 @@ Point::Point(float xx,float yy){
 ```
 
 ### 默认构造函数：
+
+在新建类的object时候，不传递参数，就可以完成初始化。初始化的值可以在默认构造函数里面设定。
+
 ```c++
 // 类定义
 class Point{
@@ -96,5 +102,22 @@ class Point{
 Point::Point(){
     x=0;
     y=0;
+}
+```
+
+### 复制构造函数
+
+根据另一个obj来创造本obj，要用&传递引用。
+```c++
+// 类定义
+class Point{
+    Public:
+         Point(Point &p);
+    Private:
+         float x,y;
+// 复制构造函数定义
+Point::Point(Point &p){
+    x=p.x;
+    y=p.y;
 }
 ```
