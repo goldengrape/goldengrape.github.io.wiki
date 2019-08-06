@@ -1,6 +1,6 @@
 # 类
 
-```c
+```c++
 //4_4.cpp
 
 #include <iostream>
