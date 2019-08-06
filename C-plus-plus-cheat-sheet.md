@@ -71,15 +71,30 @@ int main() {
 
 ### 普通的带有参数的构造函数：
 ```c++
+// 类定义
 class Point{
     Public:
          Point(float xx,float yy);
     Private:
          float x,y;
-...
-...
+// 构造函数定义
 Point::Point(float xx,float yy){
     x=xx;
-    y=yy
+    y=yy;
+}
+```
+
+### 默认构造函数：
+```c++
+// 类定义
+class Point{
+    Public:
+         Point();
+    Private:
+         float x,y;
+// 默认构造函数定义
+Point::Point(){
+    x=0;
+    y=；
 }
 ```
