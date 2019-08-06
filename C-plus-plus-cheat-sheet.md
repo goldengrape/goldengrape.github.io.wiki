@@ -75,3 +75,4 @@ class Point{
     Public:
          Point(float xx,float yy){
              x=xx; y=yy}
+```
