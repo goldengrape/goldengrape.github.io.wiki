@@ -95,6 +95,6 @@ class Point{
 // 默认构造函数定义
 Point::Point(){
     x=0;
-    y=；
+    y=0;
 }
 ```
