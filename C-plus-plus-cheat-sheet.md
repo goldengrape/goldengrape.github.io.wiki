@@ -25,6 +25,7 @@ Point::Point(float xx,float yy){
 Point::Point(float xx,float yy):x(xx),y(yy){
 }
 ```
+
 ### 默认构造函数：
 
 在新建类的object时候，不传递参数，就可以完成初始化。初始化的值可以在默认构造函数里面设定。
