@@ -1,6 +1,6 @@
 # 类
 
-```C++
+```Cpp
 //4_4.cpp
 
 #include <iostream>
@@ -66,4 +66,5 @@ int main() {
     return 0;
 }
 ```
+
 ## 构造函数
