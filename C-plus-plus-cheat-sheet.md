@@ -68,3 +68,10 @@ int main() {
 ```
 
 ## 构造函数
+
+### 带有参数的构造函数：
+```c++
+class Point{
+    Public:
+         Point(float xx,float yy){
+             x=xx; y=yy}
