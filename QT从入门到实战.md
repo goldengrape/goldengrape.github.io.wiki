@@ -11,4 +11,9 @@
     1. myWidget w; 实例化窗口对象
     1. w.show(); 显示窗口
     1. return a.exec(); 应用程序对象进入“消息循环”。
-* 按钮控件
+1. 按钮控件:
+    1. 创建：QPushButton * btn = new QPushButton
+    1. 设置父亲 setParent(this)
+    1. 设置文本 setText("文字")
+    1. 设置位置 move(宽, 高）
+    1. 
