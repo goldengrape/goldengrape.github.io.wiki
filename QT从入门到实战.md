@@ -19,3 +19,4 @@
     1. 重新指定窗口大小 resize
     1. 设置窗口标题 setWindowTitle
     1. 设置窗口固定大小 setFixedSize
+1. 信号和槽
