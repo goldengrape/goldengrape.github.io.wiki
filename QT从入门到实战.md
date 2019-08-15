@@ -2,9 +2,8 @@
 
 1. 创建Qt程序
     1. 名称、路径，不能有中文，不能有空格
-1.1 默认创建有窗口类：myWidget, 基类三种选择：
-
-    1.1.1 QWidget: 无菜单栏
+    1. 默认创建有窗口类：myWidget, 基类三种选择：
+        1. QWidget: 无菜单栏
     * QMainWindow：有菜单、工具栏、状态栏
     * QDialog：对话框
 * main()函数：
