@@ -4,11 +4,11 @@
     1. 名称、路径，不能有中文，不能有空格
     1. 默认创建有窗口类：myWidget, 基类三种选择：
         1. QWidget: 无菜单栏
-    * QMainWindow：有菜单、工具栏、状态栏
-    * QDialog：对话框
-* main()函数：
-    * QApplication a; 应用程序对象，有且只有一个
-    * myWidget w; 实例化窗口对象
-    * w.show(); 显示窗口
-    * return a.exec(); 应用程序对象进入“消息循环”。
+        1. QMainWindow：有菜单、工具栏、状态栏
+        1. QDialog：对话框
+1. main()函数：
+    1. QApplication a; 应用程序对象，有且只有一个
+    1. myWidget w; 实例化窗口对象
+    1. w.show(); 显示窗口
+    1. return a.exec(); 应用程序对象进入“消息循环”。
 * 按钮控件
