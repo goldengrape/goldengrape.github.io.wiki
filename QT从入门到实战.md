@@ -23,6 +23,8 @@
     1. 连接函数 connect()
     1. 参数:
          1. 参数1: 信号的发送者 btn
-         1. 参数2: 发送的信号, 发地址 &QPushButton::clicked
+         1. 参数2: 发送的信号, 发地址, 函数的地址 &QPushButton::clicked
          1. 参数3: 信号的接受者 this
          1. 参数4: 处理的槽函数,还是发地址 &myWidget::close
+    1. ```connect(btn,&QPushButton::clicked, this, &myWidget::close);```
+ 
