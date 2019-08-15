@@ -8,4 +8,5 @@
 
 # C++ GUI
 
-* [[C plus plus Qt Tutorial ]]
+* [[QT从入门到实战]]
+* [[Qt and C plus plus]]
