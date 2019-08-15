@@ -16,4 +16,6 @@
     1. 设置父亲 setParent(this)
     1. 设置文本 setText("文字")
     1. 设置位置 move(宽, 高）
-    1. 
+    1. 重新指定窗口大小 resize
+    1. 设置窗口标题 setWindowTitle
+    1. 设置窗口固定大小 setFixedSize
