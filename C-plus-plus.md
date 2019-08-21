@@ -1,7 +1,7 @@
 # C++基础：
 
 * [[C plus plus 语言程序设计基础]]
-* [[C++ for Python Programmers]]
+* [[CPP for Python Programmers]]
 
 # C++科学计算
 
