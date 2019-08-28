@@ -2,9 +2,10 @@
 
 # 与python类似的几个数据结构：
 
-## 数组array：
+## 静态数组array
 
-对于静态的数组，似乎是C++17里的std::array更简单好用。
+对于静态的数组，似乎是C++17里的std::array更简单好用。参考https://changkun.de/modern-cpp/zh-cn/04-containers/index.html
+
 ```c++
 #include <array>
 
@@ -31,3 +32,66 @@ std::array<int, len> arr = {1, 2, 3, 4};
 // 非法,不同于 C 风格数组，std::array 不会自动退化成 T*
 // int *arr_p = arr;
 ```
+
+## 动态数组vector
+
+与python的list非常类似。
+
+Common C++ Vector Operators
+|Vector Operation|Use|Explanation|
+|:-- |:-- |:-- |
+| | |
+
+[ ]
+
+myvector[i]
+
+access value of element at index i
+
+=
+
+myvector[i]=value
+
+assign value to element at index i
+
+push_back
+
+myvect.push_back(item)
+
+Appends item to the far end of the vector
+
+pop_back
+
+myvect.pop_back()
+
+Deletes last item (from far end) of the vector
+
+insert
+
+myvect.insert(i, item)
+
+Inserts an item at index i
+
+erase
+
+myvect.erase(i)
+
+Erases an element from index i
+
+size
+
+myvect.size()
+
+Returns the actual size used by elements
+
+capacity
+
+myvect.capacity()
+
+Returns the size of allocated storage capacity
+
+reserve
+
+myvect.reserve(amount)
+
+Request a change in capacity to amount
