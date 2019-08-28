@@ -21,3 +21,6 @@
 
 * [[QT从入门到实战]]
 * [[Qt and C plus plus]]
+
+# C++ 17参考书
+* [[A Tour of C plus plus]] http://www.stroustrup.com/Tour.html
