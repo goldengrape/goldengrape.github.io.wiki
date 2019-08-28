@@ -2,7 +2,7 @@
 
 # 与python类似的几个数据结构：
 
-## 静态数组array
+## 静态*一维*数组array
 
 对于静态的数组，似乎是C++17里的std::array更简单好用。参考https://changkun.de/modern-cpp/zh-cn/04-containers/index.html
 
