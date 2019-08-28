@@ -40,38 +40,9 @@ std::array<int, len> arr = {1, 2, 3, 4};
 * ```[]``` ``` myvector[i]``` , 访问元素at index i
 * ```=``` ```  myvector[i]=value```, 复制给第index i元素
 * ```push_back``` ```myvect.push_back(item)```, Appends item to the far end of the vector
-* pop_back
-
-myvect.pop_back()
-
-Deletes last item (from far end) of the vector
-
-insert
-
-myvect.insert(i, item)
-
-Inserts an item at index i
-
-erase
-
-myvect.erase(i)
-
-Erases an element from index i
-
-size
-
-myvect.size()
-
-Returns the actual size used by elements
-
-capacity
-
-myvect.capacity()
-
-Returns the size of allocated storage capacity
-
-reserve
-
-myvect.reserve(amount)
-
-Request a change in capacity to amount
+* ```pop_back```, ```myvect.pop_back()```, Deletes last item (from far end) of the vector
+* ```insert```, ```myvect.insert(i, item)```, Inserts an item at index i
+* ```erase```, ```myvect.erase(i)```, Erases an element from index i
+* ```size```, ```myvect.size()```, Returns the actual size used by elements
+* ```capacity```, ```myvect.capacity()```, Returns the size of allocated storage capacity
+* ```reserve```,```myvect.reserve(amount)```,Request a change in capacity to amount
