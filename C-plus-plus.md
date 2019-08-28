@@ -1,8 +1,10 @@
 * Xcode 中 C++ 17编译器设定
+
 > Open existing or create a new C++ project in Xcode
 > Click on the "show project navigator" button. It is located on the top-left section of Xcode window just below the minimize/maximize/close window buttons. It is the left-most icon and looks like a folder.
 > Click on "Build Settings" and scroll down to find and expand the section "Apple LLVM 9.0 - Language - C++"
-> Change the C++ Language Dialect combobox selection to "C++17 [-std=c++17]"    
+> Change the C++ Language Dialect combobox selection to "C++17 [-std=c++17]"   
+ 
 ![](https://i.stack.imgur.com/jvBdE.png)
 
 
