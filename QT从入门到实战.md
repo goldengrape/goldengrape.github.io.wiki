@@ -29,10 +29,12 @@
     1. ```connect(btn,&QPushButton::clicked, this, &myWidget::close);```
 1. 自定义信号和槽
     1. 自定义信号： 
+         1. 写到signals下
          1. 无返回值：void, 
          1. 需要声明，无需实现，
          1. 可以有参数，可以重载
     1. 自定义槽函数：
+         1. 可以写到public、public slot下
          1. 无返回void；
          1. 需要声明，需要实现；
          1. 可以有参数，可以重载；
