@@ -39,5 +39,8 @@
          1. 需要声明，需要实现；
          1. 可以有参数，可以重载；
     1. 触发自定义信号： emit
+1. 自定义信号/槽有重载：
+    1. 用函数指针，明确指向不同参数的函数地址；
+    1. ```void (SomeClass:: *tsignal(QString)) = &SomeClass:somesignal```
 
  
