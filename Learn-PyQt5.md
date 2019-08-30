@@ -17,5 +17,16 @@ import sys
 * 至少有一个```app=QApplication()```
 * event loop监听, 放在最后 ```app.exec_()```
 
+# MainWindow
+
+初始化是要运行父类的构造函数.
+
+```python
+class Main_Window(QMainWindow):
+    def __init__(self, *args, **kwargs):
+        super(Main_Window,self).__init__( *args, **kwargs) 
+```
+
+
 
 
