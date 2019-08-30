@@ -11,4 +11,9 @@ from PyQt5.QtWidgets import *
 from PyQt5.QtCore import *
 import sys
 ```
+# QApplication
+* 至少有一个```app=QApplication()```
+* event loop监听, 放在最后 ```app.exec_()```
+
+
 
