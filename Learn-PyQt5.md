@@ -19,7 +19,7 @@ import sys
 
 # MainWindow
 
-初始化是要运行父类的构造函数.
+* 初始化时要运行父类的构造函数.
 
 ```python
 class Main_Window(QMainWindow):
@@ -27,6 +27,12 @@ class Main_Window(QMainWindow):
         super(Main_Window,self).__init__( *args, **kwargs) 
 ```
 
+* 运行窗口时,要show()出来
+
+``` python
+window=Main_Window()
+window.show()
+```
 
 
 
