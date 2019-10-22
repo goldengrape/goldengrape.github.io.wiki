@@ -63,5 +63,11 @@
     * Sa=average arithmetic roughness; Sq=rootmean-square roughness
     * isert 251 | Sa=1.29 +- 0.16 | Sq=1.78 +- 0.40
 
+# TASS
+
+* [[Outbreak of late-onset toxic anterior segment syndrome after implantation of one-piece intraocular lenses.]]
+    * DOI
+    * [全文](https://sci-hub.tw/10.1016/j.ajo.2015.01.023)
+    * TASS爆发. This is the first report of an outbreak of late-onset TASS after implantation of a particular type of IOL. 日本黑起来也不手软呐
 
 
