@@ -1,4 +1,3 @@
-
 # 黄晶体
 
 * [[Comparison of Blue Light-Filtering IOLs and UV Light-Filtering IOLs for Cataract Surgery A Meta-Analysis]]: 
@@ -20,3 +19,11 @@
     * DOI: 10.1016/j.jcrs.2006.02.042
     * [全文](https://sci-hub.tw/10.1016/j.jcrs.2006.02.042)
     * HOYA vivinex的理论依据文献，用臭氧处理丙烯酸酯表面，降低PCO
+
+# 植入器
+
+* [[Scanning electron microscopy study of different one-piece foldable acrylic intraocular lenses after injection through microincisional cataract surgery cartridges]]
+    * DOI: 10.1007/s10792-019-01193-7
+    * [全文](https://sci-hub.tw/10.1007/s10792-019-01193-7)
+    * 不同折叠式丙烯酸人工晶状体经微切口白内障手术注射后的扫描电镜观察
+
