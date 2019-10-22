@@ -21,6 +21,11 @@
 
 # 方边/ PCO
 
+* [[Comparison of posterior capsule opacification between a 1-piece and a 3-piece microincision intraocular lens.]]
+    * DOI:10.1136/bjophthalmol-2012-301899
+    * [全文](https://sci-hub.tw/10.1136/bjophthalmol-2012-301899)
+    * 改进 MICS 人工晶状体由3片到1片触觉设计在短期内对后发性白内障的数量没有明显的变化。 与三片式人工晶状体相比，一片式人工晶状体术后1年内囊膜皱襞明显减少。
+
 * [[Active oxygen processing for acrylic intraocular lenses to prevent posterior capsule opacification]]
     * DOI: 10.1016/j.jcrs.2006.02.042
     * [全文](https://sci-hub.tw/10.1016/j.jcrs.2006.02.042)
