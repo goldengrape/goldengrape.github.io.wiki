@@ -13,12 +13,14 @@
     * 把黄晶体泡在人造模拟的房水里培养，看生物稳定性
     * 有各个晶体表面的粗糙度，这个数据还挺有意思的。另外还有人造房水的配方
 
-# PCO
+# 方边/ PCO
 
 * [[Active oxygen processing for acrylic intraocular lenses to prevent posterior capsule opacification]]
     * DOI: 10.1016/j.jcrs.2006.02.042
     * [全文](https://sci-hub.tw/10.1016/j.jcrs.2006.02.042)
     * HOYA vivinex的理论依据文献，用臭氧处理丙烯酸酯表面，降低PCO
+* [[Edge profile of commercially available square-edged intraocular lenses: Part 2.]]
+
 
 # 植入器
 
@@ -26,6 +28,15 @@
     * DOI: 10.1007/s10792-019-01193-7
     * [全文](https://sci-hub.tw/10.1007/s10792-019-01193-7)
     * 不同折叠式丙烯酸人工晶状体经微切口白内障手术注射后的扫描电镜观察: 折叠从植入器推出以后251表面会有浅表擦痕. 
+
+# 表面抛光
+
+* [[Surface properties of commercially available hydrophobic acrylic intraocular lenses: Comparative study]]
+    * DOI: 10.1016/j.jcrs.2019.04.011
+    * [全文](https://sci-hub.tw/10.1016/j.jcrs.2019.04.011)
+    * 市售疏水性丙烯酸人工晶状体表面特性的比较研究, AFM显示 Vivinex iSert XY1型人工晶状体和 Clareon SY60WF 型人工晶状体的表面粗糙度最低, 表面接触角测定结果表明，iSert 251人工晶状体具有最高的疏水性。 在所有的人工晶状体模型中，CT Lucia 601P 人工晶状体的接触角最低。 
+    * Sa=average arithmetic roughness; Sq=rootmean-square roughness
+    * isert 251 | Sa=1.29 +- 0.16 | Sq=1.78 +- 0.40
 
 
 
