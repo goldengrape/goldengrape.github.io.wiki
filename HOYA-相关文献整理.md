@@ -43,6 +43,12 @@
     * [全文](https://sci-hub.tw/10.1016/j.jcrs.2018.10.050)
     * 通过更紧的切口进行人工晶体植入并采用切口辅助技术, 可以使伤口扩大。 预装人工晶状体输送系统的植入前小切口不一定会因为伤口扩大而导致最终切口明显缩小。
 
+* [[Comparison of incision size and intraocular lens performance after implantation with three preloaded systems and one manual delivery system.]]
+    * DOI: 10.2147/OPTH.S166776
+    * [全文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6109656/)
+    * 作者 Alcon
+    * 109名受试者参与了这项研究。 人工晶状体植入术后角膜切口平均大小: u 系统2.350.019 mm，t 系统2.470.016 mm，s 系统2.540.019 mm，手动系统2.490.011 mm。 结果表明: 5个实例(全系统 t 组，n26) ，1个实例(系统 s 组，n26) ，6个实例(全系统 s 组，n26)。 术后第1天(SIA 质心0.10屈光度[轴: 83.06]) ，系统 u 的 SIA 最低。
+
 # 表面抛光
 
 * [[Surface properties of commercially available hydrophobic acrylic intraocular lenses: Comparative study]]
