@@ -49,6 +49,11 @@
     * 作者 Alcon
     * 109名受试者参与了这项研究。 人工晶状体植入术后角膜切口平均大小: u 系统2.350.019 mm，t 系统2.470.016 mm，s 系统2.540.019 mm，手动系统2.490.011 mm。 结果表明: 5个实例(全系统 t 组，n26) ，1个实例(系统 s 组，n26) ，6个实例(全系统 s 组，n26)。 术后第1天(SIA 质心0.10屈光度[轴: 83.06]) ，系统 u 的 SIA 最低。
 
+* [[Evaluation of preloaded intraocular lens injection systems: Ex vivo study.]]
+    * DOI:
+    * [全文](sci-hub.tw/10.1016/j.jcrs.2017.02.019)
+    * 模型、设计和注射系统因品牌不同而有所不同; 然而，tip越长越平行，锥尖角度越小，手术后应力越小，tip损伤越小。 所有预加载系统的易用性和手术步骤的时间不同，所有导致术后伤口拉伸。
+
 # 表面抛光
 
 * [[Surface properties of commercially available hydrophobic acrylic intraocular lenses: Comparative study]]
