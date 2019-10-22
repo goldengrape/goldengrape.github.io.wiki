@@ -74,6 +74,12 @@
     * Sa=average arithmetic roughness; Sq=rootmean-square roughness
     * isert 251 | Sa=1.29 +- 0.16 | Sq=1.78 +- 0.40
 
+# 非球面
+
+* [[Change in efficiency of aspheric intraocular lenses based on pupil diameter.]]
+    * DOI: 10.1016/j.ajo.2012.09.024
+    * [全文](https://sci-hub.tw/10.1016/j.ajo.2012.09.024)
+    * 当 Tecnis ZCB00的瞳孔直径小于3.4 mm，HOYA NY-60的瞳孔直径小于3.7 mm 时，使用这些非球面人工晶体进行球面像差矫正似乎是无效的。 约10% 的眼睛表现出最小有效直径之下。
 
 # 偏位
 
