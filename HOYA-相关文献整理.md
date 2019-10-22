@@ -68,6 +68,13 @@
     * Sa=average arithmetic roughness; Sq=rootmean-square roughness
     * isert 251 | Sa=1.29 +- 0.16 | Sq=1.78 +- 0.40
 
+
+# 偏位
+* [[Assessment of long-term intraocular lens (IOL) decentration and tilt in eyes with pseudoexfoliation syndrome (PES) following cataract surgery.]]
+    * DOI: 10.1007/s00417-018-4132-4
+    * [全文](https://sci-hub.tw/10.1007/s00417-018-4132-4)
+    * 假性剥脱综合症的偏位
+
 # TASS
 
 * [[Outbreak of late-onset toxic anterior segment syndrome after implantation of one-piece intraocular lenses.]]
