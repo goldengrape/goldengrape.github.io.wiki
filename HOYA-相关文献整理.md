@@ -25,5 +25,7 @@
 * [[Scanning electron microscopy study of different one-piece foldable acrylic intraocular lenses after injection through microincisional cataract surgery cartridges]]
     * DOI: 10.1007/s10792-019-01193-7
     * [全文](https://sci-hub.tw/10.1007/s10792-019-01193-7)
-    * 不同折叠式丙烯酸人工晶状体经微切口白内障手术注射后的扫描电镜观察
+    * 不同折叠式丙烯酸人工晶状体经微切口白内障手术注射后的扫描电镜观察: 折叠从植入器推出以后251表面会有浅表擦痕. 
+
+
 
