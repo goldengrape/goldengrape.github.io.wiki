@@ -113,4 +113,13 @@
     * TASS爆发. This is the first report of an outbreak of late-onset TASS after implantation of a particular type of IOL. 日本黑起来也不手软呐.
     * the incidence rates of infectious and noninfectious endophthalmitis were 0.055% and 0.733%, respectively. 也还算不错了. 
 
+# 度数计算
+
+* [[Accuracy of intraocular lens calculation with ray tracing.]]
+    * DOI: 10.3928/1081597X-20120815-08
+    * [全文](https://sci-hub.tw/10.3928/1081597X-20120815-08)
+    * 用ray-tracing计算IOL度数. 里面有iMics1.
+
+
+
 
