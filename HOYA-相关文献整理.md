@@ -31,6 +31,11 @@
     * 测量方边的曲率半径和光学部的边缘厚度:
     * The radius of curvature of the posterior optic edges ranged from 4.6 to 20.6 μm. Except for the Incise IOL (7.7 μm), all hydrophilic IOLs (Synthesis [10.6 μm], Asphira [13.7 μm], RayOne Hydrophilic [14.0 μm], CT Asphina [13.7 μm]) had a radius of curvature greater than 10.0 μm. For the hydrophobic IOLs, the radius of curvature was less than 10.0 μm for the Clareon (7.9 μm), EyeCee One Crystal (4.7 μm), Vivinex iSert (7.6 μm), and CT Lucia (4.6 μm), and greater than 10.0 μm for the Envista (19.7 μm), EyeCee One (13.7 μm), AF-1 iSert (19.7 μm), AF-1 (19.7 μm) and the RayOne Hydrophobic (20.6 μm). The Vivinex iSert (150.5 μm) and the Incise (218.2 μm) were the thinnest IOLs, and the RayOne Hydrophobic (375.8 μm) and RayOne Hydrophilic IOLs (477.1 μm) were the thickest of the hydrophobic and hydrophilic IOLs, respectively.
 
+* [[Intraocular lens-edge design and material factors contributing to posterior-capsulotomy rates: comparing Hoya FY60aD, PY60aD, and AcrySof SN60WF.]]
+    * DOI: 10.2147/OPTH.S48824
+    * [全文](https://www.ncbi.nlm.nih.gov/pmc/articles/pmid/24003302/)
+    *  Hoya PY60AD后发障率低于HOYA FY60AD(啥?) 但一片式的AcrySof SN60WF比三片式的HOYA好.
+
 # 植入器
 
 * [[Scanning electron microscopy study of different one-piece foldable acrylic intraocular lenses after injection through microincisional cataract surgery cartridges]]
