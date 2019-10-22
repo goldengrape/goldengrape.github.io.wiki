@@ -32,6 +32,11 @@
     * [全文](https://sci-hub.tw/10.1007/s10792-019-01193-7)
     * 不同折叠式丙烯酸人工晶状体经微切口白内障手术注射后的扫描电镜观察: 折叠从植入器推出以后251表面会有浅表擦痕. 
 
+* [[In vitro comparison of delivery performance of 4 preloaded intraocular lens injector systems for corneal and sclerocorneal incisions.]] * 
+    * DOI: 10.1016/j.jcrs.2018.10.050
+    * [全文](https://sci-hub.tw/10.1016/j.jcrs.2018.10.050)
+    * 通过更紧的切口进行人工晶体植入并采用切口辅助技术, 可以使伤口扩大。 预装人工晶状体输送系统的植入前小切口不一定会因为伤口扩大而导致最终切口明显缩小。
+
 # 表面抛光
 
 * [[Surface properties of commercially available hydrophobic acrylic intraocular lenses: Comparative study]]
