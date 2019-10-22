@@ -36,6 +36,12 @@
     * [全文](https://www.ncbi.nlm.nih.gov/pmc/articles/pmid/24003302/)
     *  Hoya PY60AD后发障率低于HOYA FY60AD(啥?) 但一片式的AcrySof SN60WF比三片式的HOYA好.
 
+* [[Posterior capsule opacification with the iMics1 NY-60 and AcrySof SN60WF 1-piece hydrophobic acrylic intraocular lenses: 3-year results of a randomized trial.]]
+    * DOI: 10.1016/j.ajo.2013.04.007
+    * [全文](https://sci-hub.tw/10.1016/j.ajo.2013.04.007)
+    * 比较 iMics1 NY-60 and AcrySof SN60WF的PCO, 
+    * Imics1 NY-60人工晶体的 PCO 评分(平均标准差)为3.02.0，AcrySof SN60WF 人工晶体的评分(p. 001)为1.91.4。 术后三年，35.6% 的患者在 iMics1 NY-60眼中行钕铝石榴石晶状体囊切除术，13.7% 的患者在 AcrySof SN60WF 眼中行晶状体囊切除术(p. 001)。 在最佳矫正视力、人工晶状体重叠、前囊膜皱襞或前囊浑浊方面无统计学差异。 未见 iMics1 NY-60人工晶体Glistening，但97% 的 AcrySof SN60WF 有Glistening.
+
 # 植入器
 
 * [[Scanning electron microscopy study of different one-piece foldable acrylic intraocular lenses after injection through microincisional cataract surgery cartridges]]
