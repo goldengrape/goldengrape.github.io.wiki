@@ -13,6 +13,12 @@
     * 把黄晶体泡在人造模拟的房水里培养，看生物稳定性
     * 有各个晶体表面的粗糙度，这个数据还挺有意思的。另外还有人造房水的配方
 
+* [[Comparison of the Ultraviolet Light Filtering across Different Intraocular Lenses.]]
+    * DOI: 10.1097/OPX.0000000000001309
+    * [全文](https://sci-hub.tw/10.1097/OPX.0000000000001309)
+    * 2018年的文献, 居然还在研究紫外阻断的截止频率. 
+    *  Acrysof (SA60AT 和 SA60WF)和 HOYA iSert 250提供了最高的紫外辐射透过率，10% 的截止波长接近400nm。 相比之下，enVista IOL 显示了最低的紫外线辐射截止值。
+
 # 方边/ PCO
 
 * [[Active oxygen processing for acrylic intraocular lenses to prevent posterior capsule opacification]]
