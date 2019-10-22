@@ -70,10 +70,18 @@
 
 
 # 偏位
+
 * [[Assessment of long-term intraocular lens (IOL) decentration and tilt in eyes with pseudoexfoliation syndrome (PES) following cataract surgery.]]
     * DOI: 10.1007/s00417-018-4132-4
     * [全文](https://sci-hub.tw/10.1007/s00417-018-4132-4)
     * 假性剥脱综合症的偏位
+
+# 特殊病例
+
+* [[Outcome of various Hydrophobic Acrylic Intraocular Lens Implantations in Children with Congenital Cataract.]]
+    * DOI: 10.5301/ejo.5000969
+    * [全文](https://sci-hub.tw/10.5301/ejo.5000969)
+    * 在儿童先天性白内障中的应用.
 
 # TASS
 
