@@ -83,6 +83,11 @@
     * [全文](https://sci-hub.tw/10.5301/ejo.5000969)
     * 在儿童先天性白内障中的应用.
 
+* [[Outcome of a New Acrylic Intraocular Lens Implantation in Pediatric Cataract.]]
+    * DOI: 10.3928/01913913-20150929-15
+    * [全文](https://sci-hub.tw/10.3928/01913913-20150929-15)
+    * 在儿童白内障中使用PC 60AD, 全文似乎没找到.
+
 # TASS
 
 * [[Outbreak of late-onset toxic anterior segment syndrome after implantation of one-piece intraocular lenses.]]
