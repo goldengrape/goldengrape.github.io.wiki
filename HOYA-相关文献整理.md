@@ -66,8 +66,9 @@
 # TASS
 
 * [[Outbreak of late-onset toxic anterior segment syndrome after implantation of one-piece intraocular lenses.]]
-    * DOI
+    * DOI: 10.1016/j.ajo.2015.01.023
     * [全文](https://sci-hub.tw/10.1016/j.ajo.2015.01.023)
-    * TASS爆发. This is the first report of an outbreak of late-onset TASS after implantation of a particular type of IOL. 日本黑起来也不手软呐
+    * TASS爆发. This is the first report of an outbreak of late-onset TASS after implantation of a particular type of IOL. 日本黑起来也不手软呐.
+    * the incidence rates of infectious and noninfectious endophthalmitis were 0.055% and 0.733%, respectively. 也还算不错了. 
 
 
