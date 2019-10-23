@@ -105,6 +105,11 @@
     * [全文](https://sci-hub.tw/10.3928/01913913-20150929-15)
     * 在儿童白内障中使用PC 60AD, 全文似乎没找到.
 
+* [[Congenital aniridia with cataract: case series]]
+    * DOI:10.1186/s12886-017-0503-6 10.1186 / s12886-017-0503-6
+    * [全文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5496261/)
+    * 先天性无虹膜患者, 植入黄晶体.
+
 # TASS
 
 * [[Outbreak of late-onset toxic anterior segment syndrome after implantation of one-piece intraocular lenses.]]
