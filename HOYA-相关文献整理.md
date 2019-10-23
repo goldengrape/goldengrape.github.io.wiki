@@ -24,6 +24,11 @@
     * [全文](https://sci-hub.tw/10.1007/s10384-011-0100-9)
     * 计算滤过蓝光的功率比(大概)
 
+* [[The Effect of Yellow Tinted Intraocular Lenses on the Result of Frequency Doubling Perimetry after Cataract Surgery]]
+    * DOI: 10.3341/kjo.2011.25.1.29
+    * [全文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039191/)
+    * 黄晶体和FDP视野之间的关系, 没影响.
+
 # 方边/ PCO
 
 * [[Comparison of posterior capsule opacification between a 1-piece and a 3-piece microincision intraocular lens.]]
