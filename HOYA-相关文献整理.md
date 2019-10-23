@@ -19,6 +19,11 @@
     * 2018年的文献, 居然还在研究紫外阻断的截止频率. 
     *  Acrysof (SA60AT 和 SA60WF)和 HOYA iSert 250提供了最高的紫外辐射透过率，10% 的截止波长接近400nm。 相比之下，enVista IOL 显示了最低的紫外线辐射截止值。
 
+* [[Measurements of transmission spectrums and estimation of retinal blue-light irradiance values of currently available clear and yellow-tinted intraocular lenses.]]
+    * DOI:10.1007/s10384-011-0100-9
+    * [全文](https://sci-hub.tw/10.1007/s10384-011-0100-9)
+    * 计算滤过蓝光的功率比(大概)
+
 # 方边/ PCO
 
 * [[Comparison of posterior capsule opacification between a 1-piece and a 3-piece microincision intraocular lens.]]
