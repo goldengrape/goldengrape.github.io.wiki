@@ -93,6 +93,11 @@
     * [全文](https://sci-hub.tw/10.1007/s00417-018-4132-4)
     * 假性剥脱综合症的偏位
 
+* [[Misalignment of a novel single-piece acrylic intraocular lens in the first three months after surgery.]]
+    * DOI: 10.1159/000356694
+    * [全文](https://sci-hub.tw/10.1159/000356694)
+    * 用Purkinje meter测量术后1小时、3周和3个月的偏位和倾斜.
+
 # 特殊病例
 
 * [[Outcome of various Hydrophobic Acrylic Intraocular Lens Implantations in Children with Congenital Cataract.]]
