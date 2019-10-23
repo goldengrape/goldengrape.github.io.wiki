@@ -118,6 +118,12 @@
     * TASS爆发. This is the first report of an outbreak of late-onset TASS after implantation of a particular type of IOL. 日本黑起来也不手软呐.
     * the incidence rates of infectious and noninfectious endophthalmitis were 0.055% and 0.733%, respectively. 也还算不错了. 
 
+* [[Late-onset toxic anterior segment syndrome]]
+    * DOI:10.1016/j.jcrs.2015.01.002
+    * [全文](https://sci-hub.tw/10.1016/j.jcrs.2015.01.002)
+    * 还是TASS, 自黑
+
+
 # 度数计算
 
 * [[Accuracy of intraocular lens calculation with ray tracing.]]
