@@ -29,6 +29,11 @@
     * [全文](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3039191/)
     * 黄晶体和FDP视野之间的关系, 没影响.
 
+* [[Frequency doubling technology perimetry after clear and yellow intraocular lens implantation.]]
+    * DOI: 10.1016/j.ajo.2006.05.021
+    * [全文](https://sci-hub.tw/10.1016/j.ajo.2006.05.021)
+    * 黄晶体对FDP/FDT倍频视野没影响.
+
 # 方边/ PCO
 
 * [[Comparison of posterior capsule opacification between a 1-piece and a 3-piece microincision intraocular lens.]]
